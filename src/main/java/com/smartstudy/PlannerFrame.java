@@ -305,6 +305,9 @@ public class PlannerFrame extends JFrame {
         button.setFont(new Font("SansSerif", Font.BOLD, 12));
         button.setForeground(foreground);
         button.setBackground(background);
+        button.setOpaque(true);
+        button.setContentAreaFilled(true);
+        button.setBorderPainted(false);
         button.setFocusPainted(false);
         button.setBorder(new EmptyBorder(9, 13, 9, 13));
         button.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
